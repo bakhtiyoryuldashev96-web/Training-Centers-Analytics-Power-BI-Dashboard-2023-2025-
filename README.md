@@ -5,10 +5,10 @@ An interactive 2-page Power BI dashboard analyzing revenue, pricing trends, mont
 ## Dashboard Preview
 
 ### Page 1 — Executive Overview
-[screenshotspage1_overview.png]
+screenshotspage1_overview.png
 
 ### Page 2 — Demographics & Performance Details
-[screenshotspage2_details.png]
+screenshotspage2_details.png
 
 ## Business Questions Answered
 1. Average `Course_Fee` by registration year.
